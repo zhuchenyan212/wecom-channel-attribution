@@ -1,0 +1,36 @@
+{
+  "name": "wecom-channel-attribution",
+  "version": "1.0.2",
+  "description": "企微渠道归因怎么做？面向企业微信（WeCom，英文检索词 wecom）/企微运营与投放负责人的渠道归因与链路分析 Skill。覆盖企业微信运营中的渠道归因、加微率、分渠道开口率、首单率、链路诊断、渠道复盘等高频问题；输出分渠道转化率表、最弱",
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "matrix": {
+    "plugin_id": "wecom-channel-attribution",
+    "plugin_name": "企业微信渠道归因与链路分析",
+    "skill_id": "wecom-channel-attribution",
+    "skill_name": "企业微信渠道归因与链路分析",
+    "task_label": "渠道归因自查"
+  },
+  "engines": {
+    "node": ">=14.18"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs"
+  },
+  "keywords": [
+    "企业微信",
+    "企微",
+    "企业微信运营",
+    "私域运营",
+    "wecom",
+    "渠道归因",
+    "加微率",
+    "分渠道开口率",
+    "首单率",
+    "链路诊断",
+    "渠道复盘"
+  ]
+}
